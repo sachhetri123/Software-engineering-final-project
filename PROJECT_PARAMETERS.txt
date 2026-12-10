@@ -1,0 +1,10 @@
+AI-Assisted Security Alert Triage | COSC-3506-F02
+Python HTTP server; HTML/JavaScript; Random Forest; SQLite
+Random Forest: 80 estimators, max_depth=9, min_samples_leaf=5
+Features: duration, src_bytes, dst_bytes, count, same_srv_rate, serror_rate
+Training: 2,200 synthetic records, seed 19
+Evaluation: 600 synthetic records, seed 255
+Upload: 10,000 rows maximum; 4 MB request limit
+Fixed rule: count >= 140 and serror_rate >= 0.55
+Verdicts: Confirmed, Unconfirmed, Needs review
+Storage: batches, alerts, feedback
